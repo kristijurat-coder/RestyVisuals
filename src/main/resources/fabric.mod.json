@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "restyvisuals",
+  "version": "${version}",
+  "name": "RestyVisuals",
+  "description": "Visuals and HUD for Minecraft 1.21.11",
+  "authors": ["RestyVisuals"],
+  "license": "MIT",
+  "icon": "assets/restyvisuals/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["com.restyvisuals.RestyVisuals"] },
+  "mixins": ["restyvisuals.mixins.json"],
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
